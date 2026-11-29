@@ -2,7 +2,7 @@ class IncidentflowCli < Formula
   desc "Install and manage the IncidentFlow Kubernetes Agent"
   homepage "https://docs.incidentflow.io/docs/cli"
   url "https://github.com/IncidentFlow-io/incidentflow-cli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "REPLACE_WITH_RELEASE_SHA256"
+  sha256 "9e3acc5e7cd84809a9bdb43cda16605462b925d8051682dcaaa2fe4b55ce9d56"
 
   depends_on "go" => :build
 
