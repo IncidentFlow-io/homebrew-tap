@@ -1,20 +1,21 @@
 # Homebrew Tap for IncidentFlow
 
-Official Homebrew tap for the IncidentFlow CLI.
+Official Homebrew tap for the IncidentFlow CLI. The package is
+`incidentflow-cli`; the command it installs is `incidentflow`.
 
 ## Install
 
 ```bash
-brew tap IncidentFlow-io/tap
-brew install incidentflow
-````
+brew install incidentflow-io/tap/incidentflow-cli
+incidentflow --version
+```
 
 ## Upgrade
 
 ```bash
-brew upgrade incidentflow
+brew upgrade incidentflow-cli
 ```
 
 ## More information
 
-https://incidentflow.io
+https://docs.incidentflow.io/docs/cli
