@@ -7,23 +7,23 @@ class IncidentflowCli < Formula
   # toolchain and no compile step. The release workflow rewrites this block.
   on_macos do
     on_arm do
-      url "https://github.com/IncidentFlow-io/incidentflow-cli/releases/download/v0.1.2/incidentflow_0.1.2_darwin_arm64.tar.gz"
-      sha256 "6261b3111d40d62809959f75bc3dbb2209c7ae636609b50f4db09876d7550dfc"
+      url "https://github.com/IncidentFlow-io/incidentflow-cli/releases/download/v0.1.3/incidentflow_0.1.3_darwin_arm64.tar.gz"
+      sha256 "8602e6acb9fbece7bd2bde70578e7a8b1c2afe41ef74eeaaa58d79bf29cf1b62"
     end
     on_intel do
-      url "https://github.com/IncidentFlow-io/incidentflow-cli/releases/download/v0.1.2/incidentflow_0.1.2_darwin_amd64.tar.gz"
-      sha256 "e55c6da505d3db4ff296b02ba434a8e88f6c0d6830dcb9b4aa536f003a364357"
+      url "https://github.com/IncidentFlow-io/incidentflow-cli/releases/download/v0.1.3/incidentflow_0.1.3_darwin_amd64.tar.gz"
+      sha256 "b5f2db86aea0161df6ebf060c303331cc620e9b559b8ed27de371ef090ffd3e2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/IncidentFlow-io/incidentflow-cli/releases/download/v0.1.2/incidentflow_0.1.2_linux_arm64.tar.gz"
-      sha256 "0b98e19551db94e5340229802e292b74ceaa15194a4a7549335cc8b5eb6abe91"
+      url "https://github.com/IncidentFlow-io/incidentflow-cli/releases/download/v0.1.3/incidentflow_0.1.3_linux_arm64.tar.gz"
+      sha256 "331b0170bc00c173ae302a4bf6be457bef32cc3f2a6d1cd40e65fd47cf2e3875"
     end
     on_intel do
-      url "https://github.com/IncidentFlow-io/incidentflow-cli/releases/download/v0.1.2/incidentflow_0.1.2_linux_amd64.tar.gz"
-      sha256 "6a5332f8a2e7aea824787bdd7c568513a9a36b19ef38668ad89720914fa8d946"
+      url "https://github.com/IncidentFlow-io/incidentflow-cli/releases/download/v0.1.3/incidentflow_0.1.3_linux_amd64.tar.gz"
+      sha256 "19889c99e46cf3b1f70639fe36c12cca8a6f313774ffc5ccbf1977ccff84a9d2"
     end
   end
 
